@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Android build
+android/.gradle/
+android/app/build/
+android/build/
+android/capacitor-*/
+android/local.properties
+
+# Capacitor
+ios/
+android/app/src/main/assets/public/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Release signing (never commit)
+keystore.properties
+*.jks
+*.keystore
+
+# Freebuff local state
+.freebuff/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Windows artifacts
+nul
